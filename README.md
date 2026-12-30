@@ -13,6 +13,7 @@ connection. It supports Intel and Apple silicon Macs running macOS 15
 Sequoia or later.
 
 ```sh
+brew trust --cask tfto/tap/crosswire
 brew install --cask tfto/tap/crosswire
 ```
 
@@ -23,6 +24,7 @@ starting routing. Select **Stop routing** before uninstalling.
 ## MiniDisc Studio
 
 ```sh
+brew trust --cask tfto/tap/md-studio
 brew install --cask tfto/tap/md-studio
 ```
 
